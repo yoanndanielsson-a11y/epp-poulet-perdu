@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EPP POULET PERDU - Gestion scolaire</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f3f5f9;
+      color: #17243a;
+    }
+    header {
+      background: #10264a;
+      color: white;
+      padding: 22px;
+      border-bottom: 4px solid #d5ad55;
+    }
+    header h1 { font-size: 23px; }
+    header p { margin-top: 7px; color: #e4d5ad; }
+    nav {
+      background: white;
+      padding: 15px;
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #ddd;
+    }
+    nav a {
+      color: #10264a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    main { padding: 25px; max-width: 1100px; margin: auto; }
+    h2 { margin-bottom: 20px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: white;
+      padding: 22px;
+      border-radius: 10px;
+      border-left: 4px solid #d5ad55;
+      box-shadow: 0 2px 8px #0000000d;
+    }
+    .card h3 { color: #52627a; font-size: 14px; }
+    .card p { font-size: 25px; font-weight: bold; margin-top: 12px; }
+    .welcome {
+      background: white;
+      padding: 24px;
+      border-radius: 10px;
+      margin-bottom: 22px;
+    }
+    .welcome p { line-height: 1.6; color: #52627a; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #718096;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EPP POULET PERDU</h1>
+    <p>Plateforme de gestion scolaire</p>
+  </header>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#eleves">Élèves</a>
+    <a href="#classes">Classes</a>
+    <a href="#enseignants">Enseignants</a>
+    <a href="#notes">Notes</a>
+    <a href="#bulletins">Bulletins</a>
+  </nav>
+
+  <main id="accueil">
+    <div class="welcome">
+      <h2>Bienvenue dans votre espace scolaire</h2>
+      <p>
+        Gérez les élèves, les enseignants, les classes,
+        les matières et les résultats scolaires de
+        l'EPP POULET PERDU depuis une seule plateforme.
+      </p>
+    </div>
+
+    <h2>Tableau de bord</h2>
+
+    <div class="cards">
+      <div class="card" id="eleves">
+        <h3>Élèves inscrits</h3>
+        <p>0</p>
+      </div>
+
+      <div class="card" id="classes">
+        <h3>Classes</h3>
+        <p>0</p>
+      </div>
+
+      <div class="card" id="enseignants">
+        <h3>Enseignants</h3>
+        <p>0</p>
+      </div>
+
+      <div class="card" id="notes">
+        <h3>Notes enregistrées</h3>
+        <p>0</p>
+      </div>
+    </div>
+
+    <div class="welcome" id="bulletins" style="margin-top:25px">
+      <h2>Gestion des bulletins</h2>
+      <p>
+        Les bulletins scolaires seront générés automatiquement
+        après l'enregistrement des notes et des résultats.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 EPP POULET PERDU - Gestion scolaire
+  </footer>
+
+</body>
+</html>
